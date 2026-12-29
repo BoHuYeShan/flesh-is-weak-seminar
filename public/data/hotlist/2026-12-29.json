@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-29",
+  "generated": "2026-12-29T09:22:03.505870",
+  "github": {
+    "title": "GitHub 热门项目",
+    "description": "最近7天新建的高星项目",
+    "items": [
+      {
+        "rank": 1,
+        "name": "fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "stars": 11258,
+        "language": "Rust",
+        "url": "https://github.com/fursonek/smooth",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 2,
+        "name": "yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "stars": 7898,
+        "language": "Go",
+        "url": "https://github.com/yetone/alma",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 3,
+        "name": "anomalyco/bloodshot",
+        "description": "A code-first film studio written in Blood",
+        "stars": 6334,
+        "language": "C",
+        "url": "https://github.com/anomalyco/bloodshot",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 4,
+        "name": "context-dot-dev/blood-browser",
+        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+        "stars": 4528,
+        "language": "JavaScript",
+        "url": "https://github.com/context-dot-dev/blood-browser",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 5,
+        "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+        "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right",
+        "stars": 3052,
+        "language": null,
+        "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+        "created": "2026-12-26"
+      },
+      {
+        "rank": 6,
+        "name": "LiteLoaderCC/LiteloaderCC",
+        "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+        "stars": 2812,
+        "language": "JavaScript",
+        "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+        "created": "2026-12-23"
+      },
+      {
+        "rank": 7,
+        "name": "rysana-os/ftlc",
+        "description": "FTLC is a C and C++ compiler",
+        "stars": 1971,
+        "language": "C++",
+        "url": "https://github.com/rysana-os/ftlc",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 8,
+        "name": "canaone-ca/canada-one",
+        "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+        "stars": 1958,
+        "language": "JavaScript",
+        "url": "https://github.com/canaone-ca/canada-one",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 9,
+        "name": "everettjf/PocketNT",
+        "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+        "stars": 1935,
+        "language": "C++",
+        "url": "https://github.com/everettjf/PocketNT",
+        "created": "2026-12-26"
+      },
+      {
+        "rank": 10,
+        "name": "brocketdesign/cat-cursor",
+        "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+        "stars": 1572,
+        "language": "Swift",
+        "url": "https://github.com/brocketdesign/cat-cursor",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 11,
+        "name": "cihataykas/talktofit-3d-exercises",
+        "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+        "stars": 1514,
+        "language": "Python",
+        "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+        "created": "2026-12-23"
+      },
+      {
+        "rank": 12,
+        "name": "adaptyteam/paywall-expert",
+        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "stars": 1265,
+        "language": "Python",
+        "url": "https://github.com/adaptyteam/paywall-expert",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 13,
+        "name": "imetn/homelab-os",
+        "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+        "stars": 1169,
+        "language": "Go",
+        "url": "https://github.com/imetn/homelab-os",
+        "created": "2026-12-23"
+      },
+      {
+        "rank": 14,
+        "name": "Symbolia-Assurance/hybrid-cls-v2",
+        "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+        "stars": 1120,
+        "language": "Python",
+        "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 15,
+        "name": "zhinea/tinydroid",
+        "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+        "stars": 1118,
+        "language": "C",
+        "url": "https://github.com/zhinea/tinydroid",
+        "created": "2026-12-28"
+      },
+      {
+        "rank": 16,
+        "name": "Revealer-team/Terminus",
+        "description": "",
+        "stars": 1095,
+        "language": "Objective-C",
+        "url": "https://github.com/Revealer-team/Terminus",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 17,
+        "name": "geliatikah/robrun",
+        "description": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
+        "stars": 1057,
+        "language": "CSS",
+        "url": "https://github.com/geliatikah/robrun",
+        "created": "2026-12-23"
+      },
+      {
+        "rank": 18,
+        "name": "AgentlyLabs/OpenFactory",
+        "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+        "stars": 995,
+        "language": "JavaScript",
+        "url": "https://github.com/AgentlyLabs/OpenFactory",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 19,
+        "name": "devzeroo/PacketTriage",
+        "description": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, ",
+        "stars": 982,
+        "language": "JavaScript",
+        "url": "https://github.com/devzeroo/PacketTriage",
+        "created": "2026-12-23"
+      },
+      {
+        "rank": 20,
+        "name": "andrewtdiz/anime-pilot",
+        "description": "An anime character built from code in Clay Engine",
+        "stars": 973,
+        "language": "TypeScript",
+        "url": "https://github.com/andrewtdiz/anime-pilot",
+        "created": "2026-12-26"
+      }
+    ]
+  },
+  "arxiv": {
+    "title": "arXiv 最新论文",
+    "description": "cs.AI 分类最新提交",
+    "items": [
+      {
+        "rank": 1,
+        "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+        "authors": [
+          "Merrick Lei",
+          "Yujia Zhang",
+          "Longbin Ji",
+          "Kaifei Wang",
+          "Xiaodi Li"
+        ],
+        "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specif",
+        "url": "http://arxiv.org/abs/2612.45391v1",
+        "pdf": "https://arxiv.org/pdf/2612.45391v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 2,
+        "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+        "authors": [
+          "Woomin Song",
+          "JB Kim",
+          "Daewon Choi",
+          "Saket Dingliwal",
+          "Jinwoo Shin"
+        ],
+        "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compac",
+        "url": "http://arxiv.org/abs/2612.45385v1",
+        "pdf": "https://arxiv.org/pdf/2612.45385v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 3,
+        "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+        "authors": [
+          "Yilun Hua",
+          "Yoav Artzi"
+        ],
+        "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger ",
+        "url": "http://arxiv.org/abs/2612.45373v1",
+        "pdf": "https://arxiv.org/pdf/2612.45373v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 4,
+        "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+        "authors": [
+          "Jeremias Shadbolt",
+          "Henri Hansen",
+          "Juho Kanniainen"
+        ],
+        "summary": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the repr",
+        "url": "http://arxiv.org/abs/2612.45357v1",
+        "pdf": "https://arxiv.org/pdf/2612.45357v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 5,
+        "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+        "authors": [
+          "Li Weigang",
+          "Felipe Ofugi Hara",
+          "Ana Sofia Schweizer Silvestre",
+          "Jaqueline Vasconcelos Braga",
+          "Claudio Reis Rodrigues"
+        ],
+        "summary": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure explicit,",
+        "url": "http://arxiv.org/abs/2612.45349v1",
+        "pdf": "https://arxiv.org/pdf/2612.45349v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 6,
+        "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+        "authors": [
+          "Erfan Darzi",
+          "Aliasghar Pourghani",
+          "Shahab Rahimirad",
+          "Sheng He"
+        ],
+        "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to",
+        "url": "http://arxiv.org/abs/2612.45343v1",
+        "pdf": "https://arxiv.org/pdf/2612.45343v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 7,
+        "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+        "authors": [
+          "Maxwell Nickell",
+          "Zhi Tu",
+          "Jimson Huang",
+          "Tianyi Zhang"
+        ],
+        "summary": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods th",
+        "url": "http://arxiv.org/abs/2612.45335v1",
+        "pdf": "https://arxiv.org/pdf/2612.45335v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 8,
+        "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+        "authors": [
+          "Sabrine Ennaji",
+          "Daria Smirnova",
+          "Maddie Gibbons",
+          "Peter Garraghan"
+        ],
+        "summary": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself. When this evidence i",
+        "url": "http://arxiv.org/abs/2612.45306v1",
+        "pdf": "https://arxiv.org/pdf/2612.45306v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 9,
+        "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
+        "authors": [
+          "Aniruddha Chattopadhyay",
+          "Ashraf Abdul-Muumin",
+          "Kaushik Roy"
+        ],
+        "summary": "In multi-hop question answering, an agent must combine facts from different passages to answer a user's question. As the agent builds a world model from these passages, its predictions can influence which facts it records. Greater agreement between predictions and recorded facts may therefore reflec",
+        "url": "http://arxiv.org/abs/2612.45303v1",
+        "pdf": "https://arxiv.org/pdf/2612.45303v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 10,
+        "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
+        "authors": [
+          "Kavya Saluja",
+          "Ehsan Aghazadeh",
+          "Hossein Pishro-Nik"
+        ],
+        "summary": "AI agents are starting to make many decisions on their own, such as approving payments or changing bookings, and they often get no sign when a decision is wrong. We ask how such an agent can act on its own and still guarantee, with high probability, that the total harm of its mistakes stays below a ",
+        "url": "http://arxiv.org/abs/2612.45280v1",
+        "pdf": "https://arxiv.org/pdf/2612.45280v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 11,
+        "title": "Decorum: Rule Evolution in Multi-Agent Forums",
+        "authors": [
+          "Anthony Baez",
+          "Max Holschneider",
+          "Tawab Safi"
+        ],
+        "summary": "Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way to organize these teams of agents. Automated multi-agent system design aims to resolve such challenges by searching over possible organizational st",
+        "url": "http://arxiv.org/abs/2612.45269v1",
+        "pdf": "https://arxiv.org/pdf/2612.45269v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 12,
+        "title": "An $H$-space structure on $S^7$ in homotopy type theory",
+        "authors": [
+          "Perry Hart"
+        ],
+        "summary": "We describe a successful autoformalization of an untruncated $H$-space structure on $S^7$ in the setting of agda-unimath, a major library of formal proofs in homotopy type theory.",
+        "url": "http://arxiv.org/abs/2612.45268v1",
+        "pdf": "https://arxiv.org/pdf/2612.45268v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 13,
+        "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+        "authors": [
+          "Azizjon Kobilov",
+          "Peizhuo Yu",
+          "Jianglin Lan"
+        ],
+        "summary": "Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for complex tasks remains challenging. This paper presents LARGE-TRE, a framework that combines a large language model (LLM) and genetic progra",
+        "url": "http://arxiv.org/abs/2612.45266v1",
+        "pdf": "https://arxiv.org/pdf/2612.45266v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 14,
+        "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+        "authors": [
+          "Xinping Lei",
+          "Kefan Yu",
+          "Jiajun Shi",
+          "Enlin Zhu",
+          "Yibo Tan"
+        ],
+        "summary": "Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it misunderstands the organization's settlement rules. Achieving such outcomes requires joint reasoning about",
+        "url": "http://arxiv.org/abs/2612.45258v1",
+        "pdf": "https://arxiv.org/pdf/2612.45258v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 15,
+        "title": "Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG",
+        "authors": [
+          "Marawan Yakout",
+          "Tannistha Maiti"
+        ],
+        "summary": "We measure where the response time of a hybrid retrieval-augmented generation (RAG) system goes, and reduce it. Moqtarineen, whose name means coupled or linked together in Arabic, is a high-performance Rust engine that routes each question to vector retrieval, to SQL analytics behind a pluggable bac",
+        "url": "http://arxiv.org/abs/2612.45247v1",
+        "pdf": "https://arxiv.org/pdf/2612.45247v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 16,
+        "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+        "authors": [
+          "Yixiang Zhu",
+          "Chenxi Xu",
+          "Jiangtao Xu",
+          "Yonghan Jiang",
+          "Ruilong Wu"
+        ],
+        "summary": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared context and compounds noisy transcription errors, whereas running every layer on every frame is too slow a",
+        "url": "http://arxiv.org/abs/2612.45239v1",
+        "pdf": "https://arxiv.org/pdf/2612.45239v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 17,
+        "title": "Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment",
+        "authors": [
+          "Yijia Fan",
+          "Jing Yang",
+          "Mingyu Liu",
+          "Kaitong Cai",
+          "Jian Wang"
+        ],
+        "summary": "Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling. However, aligning dLLMs with reinforcement learning (RL) remains a significant challenge, as the marginal likelihood of ",
+        "url": "http://arxiv.org/abs/2612.45238v1",
+        "pdf": "https://arxiv.org/pdf/2612.45238v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 18,
+        "title": "SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation",
+        "authors": [
+          "Peijie Wang",
+          "Ming-Liang Zhang",
+          "Yinggao Wang",
+          "Jun Cao",
+          "Zhong-Zhi Li"
+        ],
+        "summary": "Solid geometry requires multimodal large language models (MLLMs) to jointly interpret 3D structures and perform mathematical and spatial reasoning, yet high-quality data with aligned diagrams and verifiable solutions remains scarce. Existing data-generation methods focus primarily on plane geometry,",
+        "url": "http://arxiv.org/abs/2612.45237v1",
+        "pdf": "https://arxiv.org/pdf/2612.45237v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 19,
+        "title": "GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing",
+        "authors": [
+          "Parikshit Singh Rathore",
+          "Simone Mora",
+          "Punit Rathore"
+        ],
+        "summary": "The Normalized Difference Vegetation Index (NDVI) is widely used to assess vegetation density and health, often in combination with environmental parameters such as ambient temperature and air quality. However, developing scalable, ground-based NDVI sensing systems remains challenging due to the int",
+        "url": "http://arxiv.org/abs/2612.45225v1",
+        "pdf": "https://arxiv.org/pdf/2612.45225v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 20,
+        "title": "SteMy: Designing Agentic AI to Support Biology Lab Workflows",
+        "authors": [
+          "Enson Zheng",
+          "Yifei Qi",
+          "Winston La",
+          "Camryn Blum",
+          "Olivia Jezior"
+        ],
+        "summary": "Agentic AI is increasingly capable of supporting scientific work, yet how such agents should fit the situated, longitudinal, and physically constrained nature of laboratory research remains unclear. Through 10 months of embedded observation and co-design with eight stem cell researchers, we identifi",
+        "url": "http://arxiv.org/abs/2612.45214v1",
+        "pdf": "https://arxiv.org/pdf/2612.45214v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 21,
+        "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
+        "authors": [
+          "Raviraj Joshi"
+        ],
+        "summary": "Large language models (LLMs) are often less accurate on factual questions outside English. We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,471 questions in English and 19 Indic languages. We evaluate 18 models spanning open-weight and close",
+        "url": "http://arxiv.org/abs/2612.45210v1",
+        "pdf": "https://arxiv.org/pdf/2612.45210v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 22,
+        "title": "Data-Computed Low-Order Predictors as Inductive Biases for Neural Network Training",
+        "authors": [
+          "A. Constantin",
+          "A. Lukas",
+          "L. A. Nutricati"
+        ],
+        "summary": "Neural networks are known to learn low-complexity components of a target function preferentially during training. Motivated by this observation, we ask whether such components can instead be estimated directly from labelled training data and supplied to the network before training. We construct a co",
+        "url": "http://arxiv.org/abs/2612.45204v1",
+        "pdf": "https://arxiv.org/pdf/2612.45204v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 23,
+        "title": "Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG",
+        "authors": [
+          "Jayabrata Bhaduri",
+          "Emre Yusuf",
+          "Soham Santra"
+        ],
+        "summary": "Generative forecasters for rare events are often given extra structure, such as a topological description of the event, on the assumption that structure helps where data are scarce. We describe Tailrace, a probabilistic forecaster that omits this structure. It draws the severity of the coming extrem",
+        "url": "http://arxiv.org/abs/2612.45194v1",
+        "pdf": "https://arxiv.org/pdf/2612.45194v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 24,
+        "title": "Pre-training, Learning Rate and Annotation Budget in Amodal Instance Segmentation: A Controlled Study on Apples and Broccoli",
+        "authors": [
+          "Mehran Tarif",
+          "Mohsen Saadatpour",
+          "Davide Quaglia"
+        ],
+        "summary": "Amodal instance segmentation predicts the complete outline of an object, including the part hidden behind another, which fruit sizing needs and ordinary segmentation does not give. Obtaining it is usually assumed to require pre-training on an amodal corpus. We earlier reported that pre-training on u",
+        "url": "http://arxiv.org/abs/2612.45179v1",
+        "pdf": "https://arxiv.org/pdf/2612.45179v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 25,
+        "title": "Regime-Adaptive Tensor Methods under Gradient-Dependent Higher-Order Smoothness",
+        "authors": [
+          "Ewsey Obzherin",
+          "Alexander Gasnikov",
+          "Dmitry Kamzolov"
+        ],
+        "summary": "We consider regularized tensor methods for minimizing a smooth function bounded below. We assume that the variation of the derivative of order $p$ along a segment is controlled by a coefficient that depends on the gradient norm at its starting point. The Tensor-Adaptive Regime Method (TARA) uses thi",
+        "url": "http://arxiv.org/abs/2612.45170v1",
+        "pdf": "https://arxiv.org/pdf/2612.45170v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 26,
+        "title": "Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification",
+        "authors": [
+          "Yuri Gurov",
+          "Alexander Yusupov",
+          "Andrey Sukhanov"
+        ],
+        "summary": "We present the Fuzzy Prototype Network (FPN), a compact convolutional encoder with explicit fuzzy prototype terms. Training uses augmented views and a self-supervised objective without ground-truth class labels. We evaluate minimal supervision, in which labels are supplied for a small set of selecte",
+        "url": "http://arxiv.org/abs/2612.45161v1",
+        "pdf": "https://arxiv.org/pdf/2612.45161v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 27,
+        "title": "SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition",
+        "authors": [
+          "Wiktor Barańczyk",
+          "Paweł Kapusta",
+          "Piotr Duch"
+        ],
+        "summary": "Isolated sign language recognition (ISLR) maps a single-sign video to a closed-vocabulary gloss. Strong RGB recognisers rely on web corpora of hundreds to thousands of hours, motivating skeleton inputs. We show that far less pretraining suffices for an RGB-only model with a carefully designed loss. ",
+        "url": "http://arxiv.org/abs/2612.45140v1",
+        "pdf": "https://arxiv.org/pdf/2612.45140v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 28,
+        "title": "Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code",
+        "authors": [
+          "Vitaliy Kolodyazhniy"
+        ],
+        "summary": "Neuro-Fuzzy Kolmogorov's Network (NFKN), its predecessor Fuzzy Kolmogorov's Network (FKN), and their generalization, the Multilayer Spline-based Fuzzy Neural Network (MS-FNN), were developed between 2004 and 2011 around Kolmogorov's superposition theorem (KST), with learnable piecewise-linear or B-s",
+        "url": "http://arxiv.org/abs/2612.45126v1",
+        "pdf": "https://arxiv.org/pdf/2612.45126v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 29,
+        "title": "Guaranteed Adaptive-K in Recommendations",
+        "authors": [
+          "Nitin Bisht",
+          "Linjiang Guo",
+          "Guandong Xu"
+        ],
+        "summary": "Recommender systems (RS) are crucial in offering personalized suggestions tailored to user preferences. While conventionally, Top-K recommendation approach is widely adopted to constitute a recommendation list, its reliance on fixed recommendation sizes overlooks the diverse needs of users, leading ",
+        "url": "http://arxiv.org/abs/2612.45122v1",
+        "pdf": "https://arxiv.org/pdf/2612.45122v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 30,
+        "title": "Local Boxes Are Not Enough: Forced Classifications and Complexity of Box Models for Metric-Temporal Rules",
+        "authors": [
+          "Jan Christian Redlich",
+          "Sebastian Bosse"
+        ],
+        "summary": "Box embeddings of ontologies are trained so that zero loss certifies a logical model. What does such a certificate say about individuals when the rules have metric time windows and refer to measured data, and how hard is it to decide whether a zero-loss model exists? We study these questions for the",
+        "url": "http://arxiv.org/abs/2612.45112v1",
+        "pdf": "https://arxiv.org/pdf/2612.45112v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      }
+    ]
+  }
+}
